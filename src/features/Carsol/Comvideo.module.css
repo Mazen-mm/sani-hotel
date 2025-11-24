@@ -1,0 +1,112 @@
+
+/* -------- height -------- */
+.up{
+    height: 75vh;
+    overflow: hidden;
+}
+/* -------- img -------- */
+.item img{
+    height: 75vh;
+    object-fit: cover;
+}
+
+/* -------- text -------- */
+.titleBox p {
+    font-family: Helvetica, Arial, sans-serif ;
+    font-size: clamp(2rem,5vw,4rem);
+    line-height: 70%;
+    text-transform: uppercase;
+}
+
+/* -------- Links -------- */
+.styleLinks{
+    text-decoration: none;
+    color: #fff;
+    width: fit-content;
+    display: block;
+    margin: auto;
+    padding-bottom:2px;
+    position: relative;
+    overflow: hidden;
+}
+
+.styleLinks::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    width: 100%;
+    background: #fff;
+    transition: transform .4s ease-in-out;
+}
+
+.styleLinks:hover::after {
+    transform: translateX(-100%);
+}
+
+/* -------- allButton 4 0 0 0 0 -------- */
+.allButton{
+    bottom: 10px;
+}
+.allButton button{
+    border: 3px solid #fff !important;
+    border-radius: 50%;
+    width: 12px !important;
+    height: 12px !important;
+    margin: 0 6px !important;
+    background-color: #fff !important; 
+}
+.allButton button.active{
+    background-color: #fff !important;
+}
+.allButton button:not(.active):hover{
+    background-color: #fff !important;
+    opacity:1 !important;
+}
+.allButton button:not(.active) {
+    background-color:transparent !important;
+}
+
+/* -------- btn prev next -------- */
+.btnprev{
+    height: 100% !important;
+    width: 40% !important;
+    overflow: hidden;
+    cursor: default !important;
+}
+
+.btnprev:hover .previous{
+    display: flex;
+}
+.previous{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid ;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;   
+    position: absolute;
+}
+/*  */
+.btnnext{
+    height: 100% !important;
+    width: 40% !important;
+    overflow: hidden;
+    cursor: default !important;
+}
+.btnnext:hover .next{
+    display: flex;
+}
+.next{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid ;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;   
+    position: absolute;
+}
+

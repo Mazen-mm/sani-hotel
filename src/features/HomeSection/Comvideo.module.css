@@ -1,0 +1,87 @@
+
+.Comvideo{
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    position: absolute;
+}
+.posi::after{
+    content: "";
+    position: absolute;
+    height: 75px;
+    width: 2px;
+    bottom:0;
+    right:50%;
+    transform: translateX(50%);
+    background-color:#fff;
+    animation: hightanime 2s ease-in-out forwards;
+    -webkit-animation: hightanime 2s ease-in-out forwards;
+}
+@keyframes hightanime {
+    from {
+        height: 0px;
+    }
+    to {
+        height: 75px;
+    }
+}
+
+.textContainer{
+    position: absolute;
+    inset: 0;
+    color: white;
+    background: linear-gradient(45deg, rgba(255, 255, 255), rgb(176, 176, 176), rgba(255, 255, 255) 60%);
+    animation: bg 2s ease-in-out forwards;
+    -webkit-animation: bg 2s ease-in-out forwards;
+}
+
+@keyframes bg {
+    0% {
+      background: linear-gradient(45deg, rgba(255, 255, 255), rgb(176, 176, 176), rgba(255, 255, 255) 60%);
+    }
+    100% {
+      background: none;
+    }
+}
+
+.text1 p{
+    font-size: clamp(2.2rem, 8vw, 5rem);
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 0.9em;
+    opacity: 0;
+    user-select: none;
+}
+.text1 p:first-child{
+    animation: textAnime 1s ease-in-out forwards;
+    -webkit-animation: textAnime 1s ease-in-out forwards;
+    animation-delay: 2s;
+}
+.text1 p:nth-child(2){
+    animation: textAnime 1s ease-in-out forwards;
+    -webkit-animation: textAnime 1s ease-in-out forwards;
+    animation-delay: 2.5s;
+}
+
+.text1 p:last-child{
+    animation: textAnime 1s ease-in-out forwards;
+    -webkit-animation: textAnime 1s ease-in-out forwards;
+    animation-delay: 3s;
+}
+
+@keyframes textAnime {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.text2 p{
+    max-width: 450px;
+    font-size: clamp(17px, 4vw, 22px);
+    line-height:28px;
+    user-select: none;
+}

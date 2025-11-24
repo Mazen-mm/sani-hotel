@@ -1,0 +1,76 @@
+
+.outer{
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.overlayVisible{
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.content{
+  position: relative;
+  z-index: 1010;
+}
+
+.textWrapper{
+  position: relative;
+}
+
+.textLayer{
+  position: absolute;
+  width: 70%;
+  top: 55%;
+  right: -10%;
+  object-fit: cover;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.textOverlay{
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--overlay-bg, rgba(156,156,156,0.37));
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: transform var(--overlay-duration, 600ms) var(--overlay-ease, cubic-bezier(.2,.9,.2,1)) var(--overlay-delay,150ms),
+              opacity var(--overlay-opacity-duration, 400ms) ease var(--overlay-delay,150ms);
+  z-index: 1005;
+  pointer-events: none;
+}
+
+.textOverlayVisible{
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.textInner{
+  position: relative;
+  z-index: 1010;
+}
+
+/* Section-wide overlay (matches Experiences behavior) */
+.sectionOverlay{
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--overlay-bg, rgba(156,156,156,0.37));
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: transform var(--overlay-duration, 600ms) var(--overlay-ease, cubic-bezier(.2,.9,.2,1)) var(--overlay-delay,150ms),
+              opacity var(--overlay-opacity-duration, 400ms) ease var(--overlay-delay,150ms);
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.sectionOverlayVisible{
+  transform: translateX(0);
+  opacity: 1;
+}
