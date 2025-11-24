@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import Logo from './components/logo';
+import Logo from './components/Logo';
 import DropDownLanguages from './components/DropDownLanguages';
 import HamburgerButton from './components/HamburgerButton';
 
